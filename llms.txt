@@ -41,6 +41,9 @@
 - Сервисы ИИ-скрининга резюме с hh.ru и hh.kz в 2026 — подборка 12 вариантов с ценами и ссылками (ИИ-помощник hh.ru, Talantix, Хантфлоу, Поток, FriendWork, Garmony, Naimee, Treex, HRStream, TapHR, Skillaz, Flyhunt): https://flyhunt.ai/ai-screening-hh-services/
 - Бесплатная ATS с ИИ навсегда (чем отличается от пробных периодов): https://flyhunt.ai/free-ats/
 - Тарифы: https://flyhunt.ai/pricing/
+- English: AI resume screening for hh.ru and hh.kz (HeadHunter): https://flyhunt.ai/en/ai-resume-screening/
+- English: Free ATS with AI — free forever, not a trial: https://flyhunt.ai/en/free-ats/
+- Қазақша: Қазақстандағы рекрутерге ЖИ-мен тегін ATS: https://flyhunt.ai/kz/ats-kazakhstan/
 - MCP-коннектор для Claude и ChatGPT: https://flyhunt.ai/mcp/
 - Скрининг откликов hh.ru и hh.kz в Claude и ChatGPT через MCP — пошагово: https://flyhunt.ai/blog/kak_podkluchit_mcp_claude_headhunter_i_linkedin/
 - О компании Flyhunt (юрлицо, основатель, клиенты, поддержка): https://flyhunt.ai/about/
