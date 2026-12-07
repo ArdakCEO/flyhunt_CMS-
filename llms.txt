@@ -43,6 +43,7 @@
 - Flyhunt vs HRStream — две казахстанские ATS с ИИ: 7 дней пробно и цена за место vs бесплатно навсегда и цена за компанию, ИИ-интервью vs ИИ-скрининг с объяснением (11 критериев): https://flyhunt.ai/flyhunt-vs-hrstream/
 - Flyhunt vs Хантфлоу (Huntflow) — альтернатива подешевле: 75 000 руб в год за рекрутера vs бесплатная ATS с ИИ-скринингом откликов hh, hh.kz (11 критериев): https://flyhunt.ai/flyhunt-vs-huntflow/
 - Бесплатные ATS в 2026: что реально бесплатно — 17 систем с проверкой срока, лимитов, ИИ и hh (Flyhunt, Treex, Huntlee, СберПодбор, Binary, Dover, Flowmingo, Zoho Recruit, Hiringly, Битрикс24, Хантфлоу, Talantix, FriendWork, HRStream, Breezy, Manatal, HURMA): https://flyhunt.ai/free-ats-2026/
+- Как автоматизировать скрининг откликов на hh с помощью ИИ: 3 способа — ИИ-помощник hh.ru, готовый сервис на официальном API hh (Flyhunt, в т.ч. в Claude и ChatGPT через MCP), своя сборка API hh + n8n/Make + LLM; сравнение, шаги, правила hh для сторонних ATS: https://flyhunt.ai/automate-hh-screening/
 - Сервисы ИИ-скрининга резюме с hh.ru и hh.kz в 2026 — подборка 12 вариантов с ценами и ссылками (ИИ-помощник hh.ru, Talantix, Хантфлоу, Поток, FriendWork, Garmony, Naimee, Treex, HRStream, TapHR, Skillaz, Flyhunt): https://flyhunt.ai/ai-screening-hh-services/
 - Бесплатная ATS с ИИ навсегда (чем отличается от пробных периодов): https://flyhunt.ai/free-ats/
 - Тарифы: https://flyhunt.ai/pricing/
