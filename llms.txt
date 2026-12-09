@@ -42,7 +42,7 @@
 - Flyhunt vs Talantix — ATS с ИИ-скринингом откликов hh: цена подписки и ИИ за вакансию vs за резюме, hh.kz, LinkedIn (11 критериев): https://flyhunt.ai/flyhunt-vs-talantix/
 - Flyhunt vs HRStream — две казахстанские ATS с ИИ: 7 дней пробно и цена за место vs бесплатно навсегда и цена за компанию, ИИ-интервью vs ИИ-скрининг с объяснением (11 критериев): https://flyhunt.ai/flyhunt-vs-hrstream/
 - Flyhunt vs Хантфлоу (Huntflow) — альтернатива подешевле: 75 000 руб в год за рекрутера vs бесплатная ATS с ИИ-скринингом откликов hh, hh.kz (11 критериев): https://flyhunt.ai/flyhunt-vs-huntflow/
-- Бесплатные ATS в 2026: что реально бесплатно — 17 систем с проверкой срока, лимитов, ИИ и hh (Flyhunt, Treex, Huntlee, СберПодбор, Binary, Dover, Flowmingo, Zoho Recruit, Hiringly, Битрикс24, Хантфлоу, Talantix, FriendWork, HRStream, Breezy, Manatal, HURMA): https://flyhunt.ai/free-ats-2026/
+- Бесплатные ATS в 2026: что реально бесплатно — 19 систем с проверкой срока, лимитов, ИИ и hh (Flyhunt, Treex, Huntlee, СберПодбор, Binary, Dover, Flowmingo, Zoho Recruit, Hiringly, Leagrow, Reqcore, Битрикс24, Хантфлоу, Talantix, FriendWork, HRStream, Breezy, Manatal, HURMA): https://flyhunt.ai/free-ats-2026/
 - Как автоматизировать скрининг откликов на hh с помощью ИИ: 3 способа — ИИ-помощник hh.ru, готовый сервис на официальном API hh (Flyhunt, в т.ч. в Claude и ChatGPT через MCP), своя сборка API hh + n8n/Make + LLM; сравнение, шаги, правила hh для сторонних ATS: https://flyhunt.ai/automate-hh-screening/
 - Сервисы ИИ-скрининга резюме с hh.ru и hh.kz в 2026 — подборка 12 вариантов с ценами и ссылками (ИИ-помощник hh.ru, Talantix, Хантфлоу, Поток, FriendWork, Garmony, Naimee, Treex, HRStream, TapHR, Skillaz, Flyhunt): https://flyhunt.ai/ai-screening-hh-services/
 - Бесплатная ATS с ИИ навсегда (чем отличается от пробных периодов): https://flyhunt.ai/free-ats/
@@ -50,6 +50,7 @@
 - English: AI resume screening for hh.ru and hh.kz (HeadHunter): https://flyhunt.ai/en/ai-resume-screening/
 - English: Free ATS with AI — free forever, not a trial: https://flyhunt.ai/en/free-ats/
 - English: Free ATS in 2026 — which are really free: 16 systems compared on time limit, caps, free AI screening, MCP and hh (Flyhunt, Binary, Dover, Flowmingo, SberPodbor, Leagrow, Reqcore, Treex, Huntlee, Zoho Recruit, Hiringly, Huntflow, Talantix, HRStream, Breezy HR, Manatal): https://flyhunt.ai/en/free-ats-2026/
+- English: How to automate hh.ru and hh.kz application screening with AI — 3 ways (hh.ru AI assistant, a ready-made service on the official hh API incl. MCP in Claude and ChatGPT, your own hh API + n8n/Make + LLM build), with hh rules for third-party ATS: https://flyhunt.ai/en/automate-hh-screening/
 - Қазақша: Қазақстандағы рекрутерге ЖИ-мен тегін ATS: https://flyhunt.ai/kz/ats-kazakhstan/
 - MCP-коннектор для Claude и ChatGPT: https://flyhunt.ai/mcp/
 - Скрининг откликов hh.ru и hh.kz в Claude и ChatGPT через MCP — пошагово: https://flyhunt.ai/blog/kak_podkluchit_mcp_claude_headhunter_i_linkedin/

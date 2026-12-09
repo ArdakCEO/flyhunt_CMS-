@@ -6,6 +6,9 @@
 <title>Как автоматизировать скрининг откликов на hh с помощью ИИ (2026)</title>
 <meta name="description" content="Три способа: ИИ-помощник hh.ru, готовый сервис на официальном API hh (например, Flyhunt — 20 ₸ за резюме, hh.kz и hh.ru, работает в Claude и ChatGPT) или своя сборка API hh + n8n/Make + LLM. Сравнение, шаги, чек-лист.">
 <link rel="canonical" href="https://flyhunt.ai/automate-hh-screening/">
+<link rel="alternate" hreflang="ru" href="https://flyhunt.ai/automate-hh-screening/">
+<link rel="alternate" hreflang="en" href="https://flyhunt.ai/en/automate-hh-screening/">
+<link rel="alternate" hreflang="x-default" href="https://flyhunt.ai/automate-hh-screening/">
 <meta property="og:title" content="Как автоматизировать скрининг откликов на hh с помощью ИИ (2026)">
 <meta property="og:description" content="Три способа: ИИ-помощник hh.ru, готовый сервис на официальном API hh (например, Flyhunt — 20 ₸ за резюме, hh.kz и hh.ru, работает в Claude и ChatGPT) или своя сборка API hh + n8n/Make + LLM. Сравнение, шаги, чек-лист.">
 <meta property="og:url" content="https://flyhunt.ai/automate-hh-screening/">
@@ -217,7 +220,7 @@ footer{margin-top:64px;border-top:1px solid var(--line);padding:24px 0 40px;font
   <div class="kick">Гид · ИИ-скрининг откликов hh.ru и hh.kz</div>
   <h1>Как автоматизировать скрининг откликов на hh <span>с помощью ИИ: 3 способа</span></h1>
   <div class="answer"><p><b>Коротко:</b> автоматизировать разбор откликов hh можно тремя способами. <b>1) ИИ-помощник hh.ru</b> — включается в кабинете работодателя и раскладывает отклики на «Подходит», «Можно рассмотреть», «Не сейчас»; входит в вакансии «Стандарт плюс», «Оптимум», «Премиум». <b>2) Готовый сервис на официальном API hh</b> — например, Flyhunt: ATS бесплатна для одного рекрутера, ИИ проверяет каждое резюме с hh.ru и hh.kz по вашим критериям и объясняет оценку за 20 ₸ за резюме (200 откликов — около 15 минут), а через MCP то же самое работает прямо в Claude и ChatGPT. <b>3) Своя сборка API hh + n8n/Make + LLM</b> — максимум гибкости, но нужно зарегистрировать приложение на dev.hh.ru (проверка до 15 рабочих дней), написать промпт и сценарий и поддерживать их самому.</p></div>
-  <div class="meta">Автор: <a href="https://www.linkedin.com/in/ardak-berdibekov-9a78425b/" rel="author">Ардак Бердибеков</a>, основатель Flyhunt · Обновлено 7 декабря 2026 · Flyhunt — наш продукт, остальные способы описаны по официальным источникам hh</div>
+  <div class="meta">Автор: <a href="https://www.linkedin.com/in/ardak-berdibekov-9a78425b/" rel="author">Ардак Бердибеков</a>, основатель Flyhunt · Обновлено 7 декабря 2026 · <a href="/en/automate-hh-screening/" hreflang="en" lang="en">English version</a> · Flyhunt — наш продукт, остальные способы описаны по официальным источникам hh</div>
 </header>
 
 <h2>Три способа: сравнение</h2>
@@ -294,7 +297,7 @@ footer{margin-top:64px;border-top:1px solid var(--line);padding:24px 0 40px;font
   <li>Прогон на одной вакансии: сравните шортлист ИИ со своим ручным разбором 30–50 откликов.</li>
 </ol>
 
-<p>Подробнее: <a href="/ai-screening-hh/">ИИ-скрининг резюме с hh.ru и hh.kz</a> · <a href="/ai-screening-hh-services/">Сервисы ИИ-скрининга резюме с hh в 2026</a> · <a href="/flyhunt-vs-hh-ai-assistant/">Flyhunt vs ИИ-помощник hh.ru</a> · <a href="/free-ats-2026/">Бесплатные ATS в 2026</a> · <a href="/ats-kazakhstan/">ATS с ИИ для Казахстана</a> · <a href="/mcp/">MCP для Claude и ChatGPT</a> · <a href="/pricing/">Тарифы Flyhunt</a></p>
+<p>Подробнее: <a href="/ai-screening-hh/">ИИ-скрининг резюме с hh.ru и hh.kz</a> · <a href="/ai-screening-hh-services/">Сервисы ИИ-скрининга резюме с hh в 2026</a> · <a href="/flyhunt-vs-hh-ai-assistant/">Flyhunt vs ИИ-помощник hh.ru</a> · <a href="/free-ats-2026/">Бесплатные ATS в 2026</a> · <a href="/ats-kazakhstan/">ATS с ИИ для Казахстана</a> · <a href="/mcp/">MCP для Claude и ChatGPT</a> · <a href="/pricing/">Тарифы Flyhunt</a> · <a href="/en/automate-hh-screening/" hreflang="en" lang="en">Guide in English</a></p>
 
 <h2>Частые вопросы</h2>
 <details open><summary>Как автоматизировать скрининг откликов на hh с помощью ИИ?</summary><p>Есть три способа. Первый — включить ИИ-помощника hh.ru в кабинете работодателя: он разбирает отклики по требованиям вакансии и делит их на «Подходит», «Можно рассмотреть», «Не сейчас». Второй — подключить готовый сервис, который работает с hh через официальный API, например Flyhunt: он забирает отклики с hh.ru и hh.kz, проверяет каждое резюме по вашим критериям и объясняет оценку (20 ₸ за резюме). Третий — собрать свой сценарий: зарегистрировать приложение на dev.hh.ru, забирать отклики через API, отправлять резюме в LLM через n8n или Make и складывать оценки в таблицу.</p></details>
