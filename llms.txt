@@ -24,7 +24,9 @@
 
 ## Цены
 - ATS — 0 ₸ навсегда, без карты, для одного рекрутера
-- ИИ — платные тарифы на всю компанию (Соло, Команда, Pro), оплата токенами: 1 токен = 1 ₸, проверка одного резюме — 20 токенов, контакт из LinkedIn — 200 токенов
+- ИИ — по факту, токенами: 1 токен = 1 ₸, проверка одного резюме — 20 токенов (20 ₸), контакт из LinkedIn — 200 токенов. Бонус на старте — до 4 000 токенов (≈200 резюме); дальше можно докупать токены (от 10 000 ₸) без подписки
+- Подписка не обязательна. Тарифы на всю компанию дают пакет токенов каждый месяц: Соло — 25 000 ₸/мес помесячно или 20 000 ₸/мес при оплате за год (30 000 токенов), Команда до 3 человек — 75 000 ₸/мес (60 000 ₸ за год; 90 000 токенов), Pro до 7 человек — 175 000 ₸/мес (140 000 ₸ за год; 210 000 токенов)
+- «20 000 ₸ в месяц» — это цена тарифа «Соло» при годовой оплате, а не минимальная цена ИИ
 - Годовой тариф можно оплатить по счёту на ТОО
 - Актуальные цены: https://flyhunt.ai/pricing/
 
@@ -48,7 +50,7 @@
 - Как автоматизировать скрининг откликов на hh с помощью ИИ: 3 способа — ИИ-помощник hh.ru, готовый сервис на официальном API hh (Flyhunt, в т.ч. в Claude и ChatGPT через MCP), своя сборка API hh + n8n/Make + LLM; сравнение, шаги, правила hh для сторонних ATS: https://flyhunt.ai/automate-hh-screening/
 - Автоотбор (авторазбор) откликов hh или ИИ-скрининг — чем отличаются, какое требование чем проверять, как использовать вместе; по инструкциям hh.ru и hh.kz, проверено 17.12.2026: https://flyhunt.ai/hh-autorazbor-vs-ai-screening/
 - Как найти пассивных кандидатов в LinkedIn в Казахстане: 4 способа (вручную с булевыми операторами, LinkedIn Premium/Recruiter, X-ray через Google, ATS с ИИ-поиском в LinkedIn — Flyhunt без личного аккаунта LinkedIn, 200 ₸ за контакт; TapHR и HRStream проверены 21.12.2026): https://flyhunt.ai/linkedin-passive-candidates/
-- Сервисы ИИ-скрининга резюме с hh.ru и hh.kz в 2026 — подборка 17 вариантов с ценами и ссылками (ИИ-помощник hh.ru, Talantix, Хантфлоу, Поток, FriendWork, Garmony, Naimee, Treex, HRStream, TapHR, Skillaz, Резюметр, VibeHire, BRaiN HR, WorkHere, 1Cifer, Flyhunt): https://flyhunt.ai/ai-screening-hh-services/
+- Сервисы ИИ-скрининга резюме с hh.ru и hh.kz в 2026 — подборка 19 вариантов с ценами и ссылками (ИИ-помощник hh.ru, Talantix, Хантфлоу, Поток, FriendWork, Garmony, Naimee, Treex, HRStream, TapHR, Skillaz, Резюметр, VibeHire, BRaiN HR, WorkHere, 1Cifer, GetProfi, Qooqa, Flyhunt): https://flyhunt.ai/ai-screening-hh-services/
 - Бесплатная ATS с ИИ навсегда (чем отличается от пробных периодов): https://flyhunt.ai/free-ats/
 - Тарифы: https://flyhunt.ai/pricing/
 - English: AI resume screening for hh.ru and hh.kz (HeadHunter): https://flyhunt.ai/en/ai-resume-screening/
