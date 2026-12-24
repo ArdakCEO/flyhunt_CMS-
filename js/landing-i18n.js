@@ -16,6 +16,9 @@
     ["Ивенты", "Іс-шаралар", "Events"],
     ["Обучение ИИ", "ЖИ-ге оқыту", "AI training"],
     ["Подбор под ключ", "Кілтке дейін іріктеу", "Done-for-you hiring"],
+    ["О компании", "Компания туралы", "About"],
+    ["Бесплатная ATS с ИИ", "ЖИ бар тегін ATS", "Free ATS with AI"],
+    ["ИИ-скрининг резюме hh", "hh түйіндемелерін ЖИ-скрининг", "AI screening of hh résumés"],
     ["Оферта", "Оферта", "Terms"],
     ["Конфиденциальность", "Құпиялылық", "Privacy"],
     ["Flyhunt в Instagram", "Flyhunt Instagram-да", "Flyhunt on Instagram"],
@@ -151,6 +154,7 @@
     ["через MCP-коннектор →", "MCP-коннектор арқылы →", "via the MCP connector →"],
     ["Расширение для Chrome", "Chrome кеңейтімі", "Chrome extension"],
     ["кандидаты из LinkedIn в один клик", "LinkedIn-нен кандидаттар бір басумен", "LinkedIn candidates in one click"],
+    ["кандидаты из LinkedIn в один клик — установка из кабинета →", "LinkedIn-нен кандидаттар бір басумен — кабинеттен орнатылады →", "LinkedIn candidates in one click — install from your account →"],
     ["Нас поддерживают", "Бізді қолдайды", "Backed by"],
 
     // вопросы (главная и тарифы)
@@ -189,6 +193,7 @@
 
     // главная — финал
     ["Дайте ИИ свою вакансию", "ЖИ-ге вакансияңызды беріңіз", "Give AI your job"],
+    ["200 откликов ИИ разберёт за 15 минут и покажет лучших из вашей базы, hh и LinkedIn. Зарегистрируйтесь — ATS бесплатна навсегда.", "ЖИ 200 өтінімді 15 минутта қарап шығып, базаңыздан, hh пен LinkedIn-нен үздіктерін көрсетеді. Тіркеліңіз — ATS мәңгі тегін.", "AI will review 200 applications in 15 minutes and show you the best from your database, hh and LinkedIn. Sign up — the ATS is free forever."],
     ["200 откликов ИИ разберёт за 15 минут и покажет лучших из вашей базы, hh и LinkedIn. Зарегистрируйтесь до 20 ноября — ATS останется бесплатной навсегда.", "ЖИ 200 өтінімді 15 минутта қарап шығып, базаңыздан, hh пен LinkedIn-нен үздіктерін көрсетеді. 20 қарашаға дейін тіркеліңіз — ATS мәңгі тегін қалады.", "AI will review 200 applications in 15 minutes and show you the best from your database, hh and LinkedIn. Sign up before November 20 and the ATS stays free forever."],
 
     // тарифы

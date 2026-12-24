@@ -218,7 +218,7 @@ footer .f-links{display:flex;gap:22px;flex-wrap:wrap}
 @media (max-width:1000px){.p-grid{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:620px){.p-grid{grid-template-columns:1fr}.p-grid .p-per{min-height:0}}
 .f-soc{display:flex;gap:4px;align-items:center;margin:-6px 0}.f-soc a{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:10px;color:#5A5E8C}.f-soc a:hover{color:#00004E;background:rgba(0,0,78,.05)}.f-soc svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-.lng-sw{display:flex;gap:2px;font-size:13px;font-weight:600}.lng-sw button{border:0;background:none;font:inherit;color:var(--dim);min-width:32px;min-height:32px;padding:0 6px;border-radius:8px;cursor:pointer}.lng-sw button:hover{color:var(--ink)}.lng-sw button[aria-pressed=true]{color:var(--ink);background:var(--soft,#F6F5FF)}footer .lng-sw{margin:-8px 0}@media (max-width:900px){nav .lng-sw{display:none}}
+.lng-sw{display:flex;gap:2px;font-size:13px;font-weight:600}.lng-sw button{border:0;background:none;font:inherit;color:var(--dim);min-width:32px;min-height:32px;padding:0 6px;border-radius:8px;cursor:pointer}.lng-sw button:hover{color:var(--ink)}.lng-sw button[aria-pressed=true]{color:var(--ink);background:var(--soft,#F6F5FF)}footer .lng-sw{margin:-8px 0}@media (max-width:700px){nav{top:-32px;padding-top:32px}nav .lng-sw{position:absolute;top:2px;right:16px}}@media (max-width:420px){nav .m-tariffs{position:absolute;top:8px;left:16px;line-height:20px}nav .wrap{gap:12px}nav .right{margin-left:auto}}@media (max-width:340px){nav .btn{padding:0 7px}}
 </style>
 <style>
 /* v2 additions */
@@ -421,6 +421,6 @@ addEventListener("load",function(){setTimeout(go,6000);});})();
 </script>
 <script src="/js/landing-motion.js" defer></script>
 <script src="/js/landing-metrika.js" defer></script>
-<script>/* языки: переводы грузятся только если выбран KZ/EN */(function(){function L(){if(window.__fhI18n)return;window.__fhI18n=1;var s=document.createElement("script");s.src="/js/landing-i18n.js";document.head.appendChild(s)}var l=null;try{l=new URLSearchParams(location.search).get("lang")||localStorage.getItem("fh_lang")}catch(e){}if(l==="kz"||l==="en")L();document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".lng-sw button");if(b&&!window.__fhI18n&&b.getAttribute("data-lang")!=="ru"){window.__fhPending=b.getAttribute("data-lang");L()}})})();</script>
+<script>/* языки: переводы грузятся только если выбран KZ/EN; при сбое сети — до 3 попыток, затем снова по клику */(function(){var ready=false,busy=false;function L(n){if(ready||busy)return;busy=true;var s=document.createElement("script");s.src="/js/landing-i18n.js"+(n?"?r="+Date.now():"");s.onload=function(){ready=true};s.onerror=function(){busy=false;s.remove();if(n<2)setTimeout(function(){L(n+1)},700*(n+1))};document.head.appendChild(s)}var l=null;try{l=new URLSearchParams(location.search).get("lang")||localStorage.getItem("fh_lang")}catch(e){}if(l==="kz"||l==="en")L(0);document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".lng-sw button");if(!b||ready)return;var v=b.getAttribute("data-lang");window.__fhPending=v;try{localStorage.setItem("fh_lang",v)}catch(e){}if(v!=="ru")L(0)})})();</script>
 </body>
 </html>
