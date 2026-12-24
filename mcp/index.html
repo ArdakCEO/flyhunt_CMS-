@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="ru" data-own-lang>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -319,6 +319,7 @@
  ]
 }
 </script>
+<link rel="stylesheet" href="/css/site-lang.css">
 </head>
 <body>
 
@@ -329,7 +330,7 @@
 <nav class="v2-nav"><div class="v2-wrap">
   <a class="v2-logo" href="/"><img src="/images/landing/logo.png" alt="Flyhunt"></a>
   <div class="v2-links"><a href="/#ai">ИИ-поиск</a><a href="/#base">Своя база</a><a href="/#ats">ATS</a><a href="/pricing/">Тарифы</a><a href="/blog/">Блог</a></div>
-  <div class="v2-right"><a class="v2-tariffs" href="/pricing/">Тарифы</a><a class="v2-login" href="https://app.flyhunt.ai">Войти</a><a class="v2-btn" href="https://app.flyhunt.ai/auth/signup?utm_source=flyhunt.ai&amp;utm_medium=site&amp;utm_campaign=free-ats&amp;utm_content=mcp">Зарегистрироваться</a></div>
+  <div class="v2-right"><div class="lng-sw" role="group" aria-label="Язык"><button type="button" class="lng" data-lang="ru" aria-pressed="true">RU</button><button type="button" class="lng" data-lang="kz" aria-pressed="false">KZ</button><button type="button" class="lng" data-lang="en" aria-pressed="false">EN</button></div><a class="v2-tariffs" href="/pricing/">Тарифы</a><a class="v2-login" href="https://app.flyhunt.ai">Войти</a><a class="v2-btn" href="https://app.flyhunt.ai/auth/signup?utm_source=flyhunt.ai&amp;utm_medium=site&amp;utm_campaign=free-ats&amp;utm_content=mcp">Зарегистрироваться</a></div>
 </div></nav>
 
 <main class="container page-wrap">
@@ -863,12 +864,13 @@ async function runDemo(){
 /* ============ СТАРТ ============ */
 $('#replayBtn').addEventListener('click', runDemo);
 var savedLang = 'ru';
-try{ var sl = localStorage.getItem('fh_lang'); if(sl==='kz'||sl==='en') savedLang = sl; }catch(e){}
+try{ var sl = new URLSearchParams(location.search).get('lang') || localStorage.getItem('fh_lang'); if(sl==='kz'||sl==='en') savedLang = sl; }catch(e){}
 setLang(savedLang, false);
 let started = false;
 new IntersectionObserver((es,obs)=>{
   es.forEach(e=>{ if(e.isIntersecting && !started){ started = true; runDemo(); } });
 },{threshold:.2}).observe($('#demo'));
 </script>
+<script src="/js/site-lang.js" defer></script>
 </body>
 </html>

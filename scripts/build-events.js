@@ -84,6 +84,7 @@ ${bodyTop}<main class="container page-wrap">
 </main>
 ${footer}
 <script src="/js/nav.js"></script>
+<script src="/js/site-lang.js" defer></script>
 <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
 </body>
 </html>

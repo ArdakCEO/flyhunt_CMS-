@@ -1,0 +1,17 @@
+/* Переключатель языков на внутренних страницах (24.12.2026). Вид — как на главной; до 700 px — строкой над шапкой. */
+.lng-sw{display:flex;gap:2px;font-size:13px;font-weight:600}
+.lng-sw button{border:0;background:none;font:inherit;color:#5A5E8C;min-width:32px;min-height:32px;padding:0 6px;border-radius:8px;cursor:pointer}
+.lng-sw button:hover{color:#00004E}
+.lng-sw button[aria-pressed=true]{color:#00004E;background:#F6F5FF}
+nav .r,.wrap>header .r{display:flex;align-items:center}
+nav .r .lng-sw{order:-1}
+.lang-note{font-size:14px;line-height:1.5;color:#5A5E8C;background:#F6F5FF;border-radius:10px;padding:10px 14px;margin:0 0 18px}
+@media (max-width:700px){
+  nav{position:relative;padding-top:38px!important}
+  nav.v2-nav{position:sticky;top:-32px;padding-top:32px!important}
+  nav .lng-sw{position:absolute;top:2px;right:16px}
+}
+@media (max-width:420px){
+  .v2-nav .v2-tariffs{position:absolute;top:8px;left:16px;line-height:20px}
+}
+@media (max-width:340px){.v2-nav .v2-btn{padding:0 7px}nav .r a{margin-left:12px!important;font-size:14px}nav .wrap>a img{height:24px!important}}

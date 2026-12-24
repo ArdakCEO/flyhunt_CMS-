@@ -22,13 +22,14 @@ h1{font-size:clamp(28px,4vw,42px);line-height:1.15;margin:14px 0 24px}
 .ev-body ul,.ev-body ol{margin-left:20px}
 .ev-past{font-size:15px;color:var(--dim);margin:24px 0 18px}.ev-past a{color:var(--violet);font-weight:600}
 </style>
+<link rel="stylesheet" href="/css/site-lang.css">
 </head>
 <body>
 <div class="aurora" aria-hidden="true"><i class="a1"></i><i class="a2"></i><i class="a3"></i></div>
 <nav class="v2-nav"><div class="v2-wrap">
   <a class="v2-logo" href="/"><img src="/images/landing/logo.png" alt="Flyhunt"></a>
   <div class="v2-links"><a href="/#ai">ИИ-поиск</a><a href="/#base">Своя база</a><a href="/#ats">ATS</a><a href="/pricing/">Тарифы</a><a href="/blog/">Блог</a></div>
-  <div class="v2-right"><a class="v2-tariffs" href="/pricing/">Тарифы</a><a class="v2-login" href="https://app.flyhunt.ai">Войти</a><a class="v2-btn" href="https://app.flyhunt.ai/auth/signup?utm_source=flyhunt.ai&amp;utm_medium=site&amp;utm_campaign=free-ats&amp;utm_content=events">Зарегистрироваться</a></div>
+  <div class="v2-right"><div class="lng-sw" role="group" aria-label="Язык"><button type="button" data-lang="ru" aria-pressed="true">RU</button><button type="button" data-lang="kz" aria-pressed="false">KZ</button><button type="button" data-lang="en" aria-pressed="false">EN</button></div><a class="v2-tariffs" href="/pricing/">Тарифы</a><a class="v2-login" href="https://app.flyhunt.ai">Войти</a><a class="v2-btn" href="https://app.flyhunt.ai/auth/signup?utm_source=flyhunt.ai&amp;utm_medium=site&amp;utm_campaign=free-ats&amp;utm_content=events">Зарегистрироваться</a></div>
 </div></nav>
 <main class="container page-wrap">
   <a class="back" href="/events/">← Все ивенты</a>
@@ -62,5 +63,6 @@ fetch('/content/events.json',{cache:'no-store'}).then(r=>r.json()).then(data=>{
       : `<a class="btn-grad" href="${e.registerUrl}" target="_blank" rel="noopener">Зарегистрироваться в WhatsApp</a>`}`;
 }).catch(()=>{ document.getElementById('content').innerHTML='<p style="color:var(--dim)">Не удалось загрузить ивент.</p>'; });
 </script>
+<script src="/js/site-lang.js" defer></script>
 </body>
 </html>
