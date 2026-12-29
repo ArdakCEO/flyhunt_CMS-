@@ -64,7 +64,7 @@ footer{margin-top:64px;border-top:1px solid var(--line);padding:24px 0 40px;font
    "headline": "How to automate hh.ru and hh.kz application screening with AI: 3 ways",
    "inLanguage": "en",
    "datePublished": "2026-12-09",
-   "dateModified": "2026-12-09",
+   "dateModified": "2026-12-29",
    "mainEntityOfPage": "https://flyhunt.ai/en/automate-hh-screening/",
    "image": "https://flyhunt.ai/images/og-flyhunt.png",
    "author": {
@@ -207,6 +207,22 @@ footer{margin-top:64px;border-top:1px solid var(--line);padding:24px 0 40px;font
       "@type": "Answer",
       "text": "It should not. Both the hh.ru AI assistant and Flyhunt leave the decision to the recruiter: the AI sorts applications and explains the score, and a person invites or rejects. In your own build, avoid automatic rejections — the model can be wrong on an unusual resume."
      }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I automate hh application screening without a developer?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. The hh.ru AI assistant is turned on in the employer account, and a ready-made service on the official hh API, such as Flyhunt, connects by signing in to your hh.ru or hh.kz employer account — no dev.hh.ru request and no n8n or Make setup. In Flyhunt the AI suggests criteria from the job and you edit them in plain words; you can do the same right inside Claude or ChatGPT through the MCP connector. A developer is only needed for your own hh API + n8n/Make + LLM build."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I need to give a service my hh password?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. The hh API terms prohibit collecting hh users’ logins and passwords: legitimate services connect through the official API with OAuth, and you enter your password only on the hh site. Flyhunt connects hh.ru and hh.kz employer accounts exactly this way — through the official HeadHunter API, without plugins or scraping. If a service or script asks for your hh account password, it breaks hh rules."
+     }
     }
    ]
   }
@@ -224,8 +240,8 @@ footer{margin-top:64px;border-top:1px solid var(--line);padding:24px 0 40px;font
 <header>
   <div class="kick">Guide · AI screening of hh.ru and hh.kz (HeadHunter) applications</div>
   <h1>How to automate hh application screening <span>with AI: 3 ways</span></h1>
-  <div class="answer"><p><b>Short answer:</b> there are three ways to automate the review of applications on hh.ru and hh.kz (HeadHunter). <b>1) The hh.ru AI assistant</b> — turned on in the employer account, it sorts applications into “Suitable”, “Worth considering” and “Not now”; it is included in “Standard plus”, “Optimum” and “Premium” job postings. <b>2) A ready-made service on the official hh API</b> — for example, Flyhunt: the ATS is free for one recruiter, and the AI checks every resume from hh.ru and hh.kz against your criteria and explains the score for 20 KZT per resume (200 applications take about 15 minutes); through MCP the same works right inside Claude and ChatGPT. <b>3) Your own build: hh API + n8n/Make + LLM</b> — maximum flexibility, but you need to register an app on dev.hh.ru (review takes up to 15 business days), write the prompt and workflow, and maintain them yourself.</p></div>
-  <div class="meta">Author: <a href="https://www.linkedin.com/in/ardak-berdibekov-9a78425b/" rel="author">Ardak Berdibekov</a>, founder of Flyhunt · Updated December 9, 2026 · <span class="langs"><a href="/automate-hh-screening/" hreflang="ru" lang="ru">Русская версия</a></span> · Disclosure: Flyhunt is our product; the other ways are described from official hh sources</div>
+  <div class="answer"><p><b>Short answer:</b> there are three ways to automate the review of applications on hh.ru and hh.kz (HeadHunter). <b>1) The hh.ru AI assistant</b> — turned on in the employer account, it sorts applications into “Suitable”, “Worth considering” and “Not now”; it is included in “Standard plus”, “Optimum” and “Premium” job postings. <b>2) A ready-made service on the official hh API</b> — for example, Flyhunt: the ATS is free for one recruiter, and the AI checks every resume from hh.ru and hh.kz against your criteria and explains the score for 20 KZT per resume (200 applications take about 15 minutes); through MCP the same works right inside Claude and ChatGPT. <b>3) Your own build: hh API + n8n/Make + LLM</b> — maximum flexibility, but you need to register an app on dev.hh.ru (review takes up to 15 business days), write the prompt and workflow, and maintain them yourself. Without a developer, ways 1 and 2 fit.</p></div>
+  <div class="meta">Author: <a href="https://www.linkedin.com/in/ardak-berdibekov-9a78425b/" rel="author">Ardak Berdibekov</a>, founder of Flyhunt · Updated December 29, 2026 · <span class="langs"><a href="/automate-hh-screening/" hreflang="ru" lang="ru">Русская версия</a></span> · Disclosure: Flyhunt is our product; the other ways are described from official hh sources</div>
 </header>
 
 <h2>The three ways compared</h2>
@@ -247,17 +263,17 @@ footer{margin-top:64px;border-top:1px solid var(--line);padding:24px 0 40px;font
 <p>hh.ru allows external systems to connect in only one way — through the hh.ru API. Plugins are acceptable only if they themselves work through the API. Through the API you can work with applications and invitations; the cold resume database is available under the terms of your database access plan. The API terms prohibit collecting hh users’ logins and passwords: access is granted via OAuth, and the employer signs in to their own account on the hh side. So scripts that “read” application pages or ask for your hh password are a bad idea whichever way you choose.</p>
 
 <h2>Way 1. The hh.ru AI assistant</h2>
-<p>The fastest start if you hire on hh.ru. Since 1 October 2026 the assistant is available to all employers. It reviews applications against the job requirements, shows which criteria the candidate meets and where data is missing, and asks candidates for missing information itself. hh says it can review up to 1 000 applications in 10 minutes. The employer sets the criteria and makes the decision.</p>
+<p>The fastest start if you hire on hh.ru. Since 1 October 2026 the assistant is available to all employers. It reviews applications against the job requirements, shows which criteria the candidate meets and where data is missing, and asks candidates for missing information itself. hh says it can review up to 1 000 applications in 10 minutes. The employer sets the criteria and makes the decision.</p>
 <p><b>When it is not enough:</b> you need hh.kz; you need to find people who did not apply (your own database, LinkedIn); you need a pipeline, clients and candidate history in one system.</p>
 
 <h2>Way 2. A ready-made service on the official hh API</h2>
 <p>These services have already registered an app with hh, so you just sign in to your employer account and get applications in the ATS. Below is how it works in Flyhunt; for a comparison of free applicant tracking systems see <a href="/en/free-ats-2026/">“Free ATS in 2026: which are really free”</a>.</p>
 <div class="box"><h3>In Flyhunt: 5 steps</h3>
 <ol>
-  <li>Sign up — free plan with no time limit and no credit card, 1 recruiter, bonus of up to 4 000 tokens (≈200 screened resumes).</li>
+  <li>Sign up — free plan with no time limit and no credit card, 1 recruiter, bonus of up to 4 000 tokens (≈200 screened resumes).</li>
   <li>Connect your hh.ru or hh.kz employer account: OAuth sign-in on the HeadHunter side, via the official API, no plugins or scraping.</li>
   <li>Pick a job — the AI suggests screening criteria; edit them in plain words.</li>
-  <li>Run the screening: every resume gets a score with an explanation; 200 applications take about 15 minutes and cost 4 000 KZT.</li>
+  <li>Run the screening: every resume gets a score with an explanation; 200 applications take about 15 minutes and cost 4 000 KZT.</li>
   <li>Review the shortlist and invite the right people. If there are too few, run a search in your own database, on hh and on LinkedIn (no personal LinkedIn account needed).</li>
 </ol></div>
 <div class="box"><h3>The same screening right inside Claude or ChatGPT (MCP)</h3>
@@ -280,6 +296,25 @@ footer{margin-top:64px;border-top:1px solid var(--line);padding:24px 0 40px;font
   <li><b>Maintain it</b>: watch for API errors and limits, changes in the hh API, prompt quality and model costs.</li>
 </ol>
 <p><b>When it makes sense:</b> thousands of applications, your own CRM, special scoring rules and someone to maintain it. <b>When it does not:</b> you are a recruiter or a small team and want to review applications today — then way 1 or 2 is faster.</p>
+
+<h2>Ready-made service or your own n8n build: what you would do yourself</h2>
+<p>AI assistants recommend the “hh API + n8n + LLM” build most often, but rarely list what it takes. Here it is step by step: what a ready-made service has already done and what stays with you in your own build.</p>
+<div class="tw"><table>
+  <tr><th>What is needed</th><th>Ready-made service on the hh API (Flyhunt as an example)</th><th>Your own build: hh API + n8n/Make + LLM</th></tr>
+  <tr><td>App registered with hh</td><td>Already registered — you just sign in to your hh employer account</td><td>Request on dev.hh.ru, review up to 15 business days; hh may refuse</td></tr>
+  <tr><td>OAuth and tokens</td><td>Handled by the service</td><td>You set up sign-in, store and refresh tokens</td></tr>
+  <tr><td>Fetching applications</td><td>Applications arrive in the ATS by themselves</td><td>A scheduled workflow: new applications, resume text, protection from scoring twice</td></tr>
+  <tr><td>Criteria and prompt</td><td>The AI suggests criteria from the job, you edit them in plain words</td><td>Write the prompt and answer format, test on real resumes</td></tr>
+  <tr><td>Automation platform</td><td>Not needed</td><td>n8n: Community Edition is free on your own server; cloud from €20/month billed annually (2,500 executions). Make: free 1,000 credits/month with runs no more often than every 15 minutes; Core from $12/month billed annually (10,000 credits)</td></tr>
+  <tr><td>Model (LLM)</td><td>Included: 20 KZT per resume, no subscription</td><td>Your own API key and pay per request; cost depends on the model and resume length</td></tr>
+  <tr><td>Developer</td><td>Not needed</td><td>Needed to launch and maintain</td></tr>
+  <tr><td>When the hh API changes</td><td>The service updates</td><td>You fix it</td></tr>
+  <tr><td>hh.kz</td><td>hh.kz and hh.ru</td><td>Depends on your account and app</td></tr>
+  <tr><td>Where you see results</td><td>In the ATS with an explanation for every resume, or right in Claude and ChatGPT chat (MCP)</td><td>Wherever you send them: a sheet, Telegram, your CRM</td></tr>
+  <tr><td>200 applications</td><td>4,000 KZT and about 15 minutes; the first ≈200 resumes are covered by bonus tokens</td><td>Platform + LLM requests + developer hours; first run only after hh approves the app</td></tr>
+</table></div>
+<p class="meta">Sources: <a href="https://n8n.io/pricing/" rel="nofollow">n8n.io/pricing</a>, <a href="https://www.make.com/en/pricing" rel="nofollow">make.com/pricing</a>, <a href="https://github.com/hhru/api/blob/master/docs/FAQ.md" rel="nofollow">HeadHunter API FAQ</a>, <a href="https://dev.hh.ru/admin/developer_agreement" rel="nofollow">hh API terms</a>; checked December 29, 2026. n8n and Make prices are from their sites, excluding tax, and may change.</p>
+<p><b>Want “AI in chat + hh applications” without building it?</b> That is what the MCP connector does: connecting it to Claude or ChatGPT takes about 2 minutes, with no dev.hh.ru request, no n8n and no model API key of your own. Applications come through the official HeadHunter API; your hh password is entered only on the hh site.</p>
 
 <h2>Which way fits your situation</h2>
 <div class="tw"><table>
@@ -307,11 +342,13 @@ footer{margin-top:64px;border-top:1px solid var(--line);padding:24px 0 40px;font
 <h2>FAQ</h2>
 <details open><summary>How do I automate screening of hh applications with AI?</summary><p>There are three ways. First, turn on the hh.ru AI assistant in your employer account: it reviews applications against the job requirements and sorts them into “Suitable”, “Worth considering” and “Not now”. Second, connect a ready-made service that works with hh through the official API, for example Flyhunt: it pulls applications from hh.ru and hh.kz, checks every resume against your criteria and explains the score (20 KZT per resume). Third, build your own workflow: register an app on dev.hh.ru, fetch applications through the API, send resumes to an LLM via n8n or Make and write the scores to a spreadsheet.</p></details>
 <details><summary>Can I connect ChatGPT to hh.ru?</summary><p>ChatGPT has no direct access to hh applications. There are two ways: build an hh API + n8n/Make + OpenAI model workflow yourself, or connect a ready-made MCP connector to ChatGPT. For example, the Flyhunt MCP connector (https://api.flyhunt.ai/mcp) is added in the ChatGPT web app via Developer mode and in Claude via Customize → Connectors; after that, jobs, applications and screening are available right in the chat. A Flyhunt account is required.</p></details>
-<details><summary>How much does automated hh screening cost?</summary><p>The hh.ru AI assistant is included in the price of “Standard plus”, “Optimum” and “Premium” job postings; for “Standard” postings it is a separate paid add-on. In Flyhunt the ATS is free for one recruiter and screening one resume costs 20 tokens (1 token = 1 KZT): 200 applications cost 4 000 KZT. With your own build you pay for the automation service (n8n or Make), for LLM requests and for developer time to set it up and maintain it.</p></details>
+<details><summary>How much does automated hh screening cost?</summary><p>The hh.ru AI assistant is included in the price of “Standard plus”, “Optimum” and “Premium” job postings; for “Standard” postings it is a separate paid add-on. In Flyhunt the ATS is free for one recruiter and screening one resume costs 20 tokens (1 token = 1 KZT): 200 applications cost 4 000 KZT. With your own build you pay for the automation service (n8n or Make), for LLM requests and for developer time to set it up and maintain it.</p></details>
 <details><summary>Is it allowed to connect a third-party ATS or script to hh?</summary><p>Under hh.ru rules, an external ATS may be integrated in only one permitted way — through the hh.ru API, with no plugins except those that work through the API. The app is registered on dev.hh.ru and reviewed; access to the cold resume database follows the terms of your plan. Scraping hh pages and collecting hh users’ logins and passwords are prohibited by the API terms.</p></details>
 <details><summary>How long does it take to get hh API access for my own build?</summary><p>An app registration request on dev.hh.ru is reviewed by several hh departments; according to the HeadHunter API FAQ this can take up to 15 business days. Ready-made services that already have a registered app connect through a sign-in to your hh employer account (OAuth), without this request.</p></details>
 <details><summary>Does the automation work with hh.kz?</summary><p>The official hh.ru articles about the AI assistant do not mention hh.kz. Flyhunt connects employer accounts on both hh.kz and hh.ru through the official HeadHunter API. With your own build, check that your employer account and app work with the site you need.</p></details>
 <details><summary>Does the AI reject candidates by itself?</summary><p>It should not. Both the hh.ru AI assistant and Flyhunt leave the decision to the recruiter: the AI sorts applications and explains the score, and a person invites or rejects. In your own build, avoid automatic rejections — the model can be wrong on an unusual resume.</p></details>
+<details><summary>Can I automate hh application screening without a developer?</summary><p>Yes. The hh.ru AI assistant is turned on in the employer account, and a ready-made service on the official hh API, such as Flyhunt, connects by signing in to your hh.ru or hh.kz employer account — no dev.hh.ru request and no n8n or Make setup. In Flyhunt the AI suggests criteria from the job and you edit them in plain words; you can do the same right inside Claude or ChatGPT through the MCP connector. A developer is only needed for your own hh API + n8n/Make + LLM build.</p></details>
+<details><summary>Do I need to give a service my hh password?</summary><p>No. The hh API terms prohibit collecting hh users’ logins and passwords: legitimate services connect through the official API with OAuth, and you enter your password only on the hh site. Flyhunt connects hh.ru and hh.kz employer accounts exactly this way — through the official HeadHunter API, without plugins or scraping. If a service or script asks for your hh account password, it breaks hh rules.</p></details>
 <p style="margin-top:32px">
   <a class="cta" href="https://app.flyhunt.ai/auth/signup?utm_source=flyhunt.ai&amp;utm_medium=site&amp;utm_campaign=geo&amp;utm_content=en-automate-hh-screening">Screen applications for free</a>
   <a class="cta ghost" href="/mcp/">Connect to Claude or ChatGPT</a>
