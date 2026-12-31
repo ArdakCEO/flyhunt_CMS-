@@ -53,7 +53,7 @@
 - Автоотбор (авторазбор) откликов hh или ИИ-скрининг — чем отличаются, какое требование чем проверять, как использовать вместе; по инструкциям hh.ru и hh.kz, проверено 17.12.2026: https://flyhunt.ai/hh-autorazbor-vs-ai-screening/
 - Нейросеть для отбора резюме с hh.ru: 6 вариантов — ИИ-помощник hh.ru, Резюметр, GetProfi, Talantix ИИ, VibeHire, Flyhunt; как подключаются (только через API hh), что делает нейросеть, hh.kz, сколько стоит разобрать 200 откликов; проверено 25.12.2026: https://flyhunt.ai/neiroset-otbor-rezume-hh/
 - Как найти пассивных кандидатов в LinkedIn в Казахстане: 4 способа (вручную с булевыми операторами, LinkedIn Premium/Recruiter, X-ray через Google, ATS с ИИ-поиском в LinkedIn — Flyhunt без личного аккаунта LinkedIn, 200 ₸ за контакт; TapHR и HRStream проверены 21.12.2026): https://flyhunt.ai/linkedin-passive-candidates/
-- Сервисы ИИ-скрининга резюме с hh.ru и hh.kz в 2026 — подборка 19 вариантов с ценами и ссылками (ИИ-помощник hh.ru, Talantix, Хантфлоу, Поток, FriendWork, Garmony, Naimee, Treex, HRStream, TapHR, Skillaz, Резюметр, VibeHire, BRaiN HR, WorkHere, 1Cifer, GetProfi, Qooqa, Flyhunt): https://flyhunt.ai/ai-screening-hh-services/
+- Сервисы ИИ-скрининга резюме с hh.ru и hh.kz в 2026 — подборка 21 варианта с ценами и ссылками (ИИ-помощник hh.ru, Talantix, Хантфлоу, Поток, FriendWork, Garmony, Naimee, Treex, HRStream, TapHR, Skillaz, Резюметр, VibeHire, BRaiN HR, WorkHere, 1Cifer, GetProfi, Qooqa, AI CV Insight, AIHRBP, Flyhunt): https://flyhunt.ai/ai-screening-hh-services/
 - Бесплатная ATS с ИИ навсегда (чем отличается от пробных периодов): https://flyhunt.ai/free-ats/
 - Тарифы: https://flyhunt.ai/pricing/
 - English: AI resume screening for hh.ru and hh.kz (HeadHunter): https://flyhunt.ai/en/ai-resume-screening/
